@@ -1,0 +1,1 @@
+{"name":"ordered-steps","private":true,"version":"2.0.0","engines":{"node":"20.x"},"dependencies":{"@upstash/redis":"^1.34.0","web-push":"^3.6.7"}}
